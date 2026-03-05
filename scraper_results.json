@@ -1,0 +1,81 @@
+{
+  "stats": {
+    "total_fetched": 11,
+    "total_errors": 1,
+    "total_bytes": 68040
+  },
+  "pages": [
+    {
+      "url": "https://example.com/",
+      "status": 200,
+      "bytes": 8294,
+      "ms": 276
+    },
+    {
+      "url": "https://example.com/blog",
+      "status": 200,
+      "bytes": 8885,
+      "ms": 125
+    },
+    {
+      "url": "https://example.com/products",
+      "status": 200,
+      "bytes": 12336,
+      "ms": 192
+    },
+    {
+      "url": "https://example.com/about",
+      "status": 200,
+      "bytes": 4024,
+      "ms": 223
+    },
+    {
+      "url": "https://example.com/blog/post-2",
+      "status": 200,
+      "bytes": 3368,
+      "ms": 161
+    },
+    {
+      "url": "https://example.com/blog/post-1",
+      "status": 200,
+      "bytes": 3162,
+      "ms": 285
+    },
+    {
+      "url": "https://example.com/products/1",
+      "status": 200,
+      "bytes": 6137,
+      "ms": 272
+    },
+    {
+      "url": "https://example.com/products/2",
+      "status": 500,
+      "bytes": 0,
+      "ms": 154
+    },
+    {
+      "url": "https://example.com/products/3",
+      "status": 200,
+      "bytes": 7145,
+      "ms": 248
+    },
+    {
+      "url": "https://example.com/team",
+      "status": 200,
+      "bytes": 4672,
+      "ms": 192
+    },
+    {
+      "url": "https://example.com/cart",
+      "status": 200,
+      "bytes": 4442,
+      "ms": 280
+    },
+    {
+      "url": "https://example.com/checkout",
+      "status": 200,
+      "bytes": 5575,
+      "ms": 488
+    }
+  ]
+}
