@@ -11,7 +11,7 @@ What you will learn:
 
 import threading
 import time
-
+from threading import Timer
 
 # ──────────────────────────────────────────
 # 1. Simplest thread
@@ -113,8 +113,10 @@ def demo_thread_class():
 # ──────────────────────────────────────────
 def background_monitor():
     """Daemon thread — terminates automatically when main thread exits"""
+    i = 0
     while True:
-        print("  [Monitor] System is running...")
+        print(f"  [Monitor{i}] System is running...")
+        i += 1
         time.sleep(0.5)
 
 
@@ -154,6 +156,8 @@ def demo_daemon():
 
     monitor = threading.Thread(target=background_monitor, daemon=True)
     monitor.start()
+    test_timer = Timer(5, lambda: print("Timer is stated in 5 secconds"))
+    test_timer.start()
 
     # Main thread works for 1.5 seconds
     for i in range(3):
